@@ -9,81 +9,111 @@
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/script.js"></script>
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#be185d" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#831843" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="js/contact-kaart.js"></script>
+  <script defer src="js/menu.js"></script>
 </head>
-<body class="mx-auto grid max-w-6xl grid-cols-1 gap-6 bg-gray-50 px-4 py-6 text-gray-900 lg:grid-cols-3">
+<body class="mx-auto grid max-w-6xl grid-cols-1 gap-6 bg-gray-50 dark:bg-gray-900 px-4 py-6 text-gray-900 dark:text-gray-100 lg:grid-cols-3">
 
-  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Ga naar de inhoud</a>
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Ga naar de inhoud</a>
 
   <header class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-black px-4 py-3 text-white lg:col-span-3">
-    <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"><img src="images/logo.webp" alt="Ilyas Janssens, naar de startpagina" width="150" height="60" class="w-16"></a>
+    <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"><img src="images/logo.webp" alt="Home" width="200" height="200" class="w-16"></a>
 
     <input type="checkbox" id="menu-knop" class="peer sr-only">
-    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-700 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
     <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
       <ul class="flex flex-col md:flex-row md:gap-2">
         <li><a href="index.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Home</a></li>
-        <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Portfolio</a></li>
+        <li class="group relative">
+          <a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Portfolio</a>
+          <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-black p-2 shadow group-hover:block group-focus-within:block">
+            <li><a href="project1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Slimme woning in Python</a></li>
+            <li><a href="project2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Netwerktopologie</a></li>
+            <li><a href="project3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">King-of-the-hill</a></li>
+            <li><a href="project4.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 4</a></li>
+            <li><a href="project5.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 5</a></li>
+            <li><a href="project6.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 6</a></li>
+          </ul>
+        </li>
         <li><a href="contact.html" aria-current="page" class="block rounded-lg px-3 py-2 font-semibold text-cyan-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Contact</a></li>
+        <li><button type="button" id="modus-knop" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Donkere modus</button></li>
       </ul>
     </nav>
   </header>
 
   <main id="inhoud" class="lg:col-span-2">
     <h1 class="mb-2 text-3xl font-semibold tracking-tight">Contact</h1>
-    <p class="mb-6 text-gray-700">Velden met een <span class="font-semibold text-red-700">*</span> zijn verplicht.</p>
+        <p class="mb-6 text-gray-700 dark:text-gray-300">Velden met een <span class="font-semibold text-red-700 dark:text-red-300">*</span> zijn verplicht.</p>
 
     <form name="contact" method="POST" data-netlify="true" class="space-y-4">
       <div>
-        <label for="voornaam" class="block font-semibold">Voornaam <span class="text-red-700" aria-hidden="true">*</span></label>
-        <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        <label for="voornaam" class="block font-semibold">Voornaam <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
+        <input type="text" id="voornaam" name="voornaam" autocomplete="given-name" required class="mt-1 w-full rounded-lg border border-gray-400 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">      
       </div>
 
       <div>
-        <label for="achternaam" class="block font-semibold">Achternaam <span class="text-red-700" aria-hidden="true">*</span></label>
-        <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        <label for="achternaam" class="block font-semibold">Achternaam <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
+        <input type="text" id="achternaam" name="achternaam" autocomplete="family-name" required class="mt-1 w-full rounded-lg border border-gray-400 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">      
       </div>
 
       <div>
-        <label for="mail" class="block font-semibold">E-mailadres <span class="text-red-700" aria-hidden="true">*</span></label>
-        <input type="email" id="mail" name="email" autocomplete="email" required aria-describedby="mail-hulp" class="peer mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-        <p id="mail-hulp" class="mt-1 text-sm text-gray-600">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
-        <p class="mt-1 hidden text-sm font-semibold text-red-700 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
+        <label for="mail" class="block font-semibold">E-mailadres <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
+        <input type="email" id="mail" name="email" autocomplete="email" required aria-describedby="mail-hulp" class="peer mt-1 w-full rounded-lg border border-gray-400 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 user-invalid:border-red-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+        <p id="mail-hulp" class="mt-1 text-sm text-gray-600 dark:text-gray-300">Vul een e-mailadres in zoals naam@voorbeeld.be.</p>
+        <p class="mt-1 hidden text-sm font-semibold text-red-700 dark:text-red-300 peer-user-invalid:block">Dit e-mailadres klopt niet. Vul het in zoals naam@voorbeeld.be.</p>
       </div>
 
       <div>
         <label for="onderwerp" class="block font-semibold">Onderwerp</label>
-        <input type="text" id="onderwerp" name="onderwerp" class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        <input type="text" id="onderwerp" name="onderwerp" class="mt-1 w-full rounded-lg border border-gray-400 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
       </div>
 
       <div>
-        <label for="bericht" class="block font-semibold">Bericht <span class="text-red-700" aria-hidden="true">*</span></label>
-        <textarea id="bericht" name="bericht" rows="6" required class="mt-1 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"></textarea>
+        <label for="bericht" class="block font-semibold">Bericht <span class="text-red-700 dark:text-red-300" aria-hidden="true">*</span></label>
+        <textarea id="bericht" name="bericht" rows="6" required class="mt-1 w-full rounded-lg border border-gray-400 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300"></textarea>      
       </div>
 
-      <button type="submit" class="rounded-lg bg-pink-700 px-5 py-2 font-semibold text-white hover:bg-pink-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Verstuur</button>
+      <button type="submit" class="rounded-lg bg-pink-700 px-5 py-2 font-semibold text-white hover:bg-pink-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Verstuur</button>    
     </form>
-    <p class="mt-4 text-sm text-gray-600">Ik gebruik je gegevens enkel om op je te antwoorden.</p>
+    <p class="mt-4 text-sm text-gray-600 dark:text-gray-300">Ik gebruik je gegevens enkel om op je te antwoorden.</p>
   </main>
 
   <aside class="flex flex-col gap-4">
     <h2 class="text-xl font-semibold">Contactgegevens</h2>
+
     <section>
       <h3 class="font-semibold">Adres</h3>
-      <p class="text-gray-700">Teststraat 20, 2000 Antwerpen</p>
+      <p class="text-gray-700 dark:text-gray-300">Teststraat 20, 2000 Antwerpen</p>
     </section>
+
     <section>
       <h3 class="font-semibold">E-mail</h3>
-      <p><a href="mailto:ilyas.janssens@student.ap.be" class="text-blue-700 underline hover:text-blue-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">ilyas.janssens@student.ap.be</a></p>
+      <p><a href="mailto:ilyas.janssens@student.ap.be" class="text-blue-700 dark:text-blue-300 underline hover:text-blue-900 dark:hover:text-blue-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">ilyas.janssens@student.ap.be</a></p>    
     </section>
+
     <section>
       <h3 class="font-semibold">Telefoon</h3>
-      <p class="text-gray-700">+32 423 456 78 90</p>
+      <p class="text-gray-700 dark:text-gray-300">+32 423 456 78 90</p>
+    </section>
+    
+    <section class="flex flex-col gap-2">
+      <h3 class="font-semibold">Hier vind je me</h3>
+      <div id="kaart" class="relative z-0 h-64 w-full rounded-lg"></div>
     </section>
   </aside>
 
   <footer class="rounded-lg bg-black px-4 py-4 text-center text-sm text-white lg:col-span-3">
-    <p>&copy; 2026 Ilyas Janssens</p>
+    <p>&copy; <span data-jaar>2026</span> Ilyas Janssens</p>
   </footer>
 </body>
 </html>

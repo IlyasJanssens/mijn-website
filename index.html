@@ -9,38 +9,57 @@
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/script.js"></script>
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#be185d" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#831843" media="(prefers-color-scheme: dark)">
+  <script defer src="js/menu.js"></script>
 </head>
-<body class="mx-auto grid max-w-6xl grid-cols-1 gap-6 bg-gray-50 px-4 py-6 text-gray-900 lg:grid-cols-3">
+<body class="mx-auto grid max-w-6xl grid-cols-1 gap-6 bg-gray-50 dark:bg-gray-900 px-4 py-6 text-gray-900 dark:text-gray-100 lg:grid-cols-3">
 
-  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Ga naar de inhoud</a>
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Ga naar de inhoud</a>
 
   <header class="flex flex-wrap items-center justify-between gap-2 rounded-lg bg-black px-4 py-3 text-white lg:col-span-3">
-    <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"><img src="images/logo.webp" alt="Ilyas Janssens" width="150" height="60" class="w-16"></a>
+    <a href="index.html" class="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"><img src="images/logo.webp" alt="Home" width="200" height="200" class="w-16"></a>
 
     <input type="checkbox" id="menu-knop" class="peer sr-only">
-    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+    <label for="menu-knop" class="cursor-pointer rounded-lg border border-gray-300 dark:border-gray-700 px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
 
     <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
       <ul class="flex flex-col md:flex-row md:gap-2">
         <li><a href="index.html" aria-current="page" class="block rounded-lg px-3 py-2 font-semibold text-cyan-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Home</a></li>
-        <li><a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Portfolio</a></li>
+        <li class="group relative">
+          <a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Portfolio</a>
+          <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-black p-2 shadow group-hover:block group-focus-within:block">
+            <li><a href="project1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Slimme woning in Python</a></li>
+            <li><a href="project2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Netwerktopologie</a></li>
+            <li><a href="project3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">King-of-the-hill</a></li>
+            <li><a href="project4.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 4</a></li>
+            <li><a href="project5.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 5</a></li>
+            <li><a href="project6.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 6</a></li>
+          </ul>
+        </li>
         <li><a href="contact.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Contact</a></li>
+        <li><button type="button" id="modus-knop" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Donkere modus</button></li>
       </ul>
     </nav>
   </header>
 
   <main id="inhoud" class="flex flex-col items-start gap-4 lg:col-span-2">
     <section class="flex flex-col gap-4 sm:flex-row sm:gap-6">
-      <img src="images/ilyas.jpg" alt="Portretfoto van Ilyas" width="1200" height="800" class="size-48 flex-none rounded-full object-cover">
+      <img src="images/ilyas.webp" alt="Portretfoto van Ilyas" width="400" height="533" class="size-48 flex-none rounded-full object-cover">
       <article class="flex flex-col gap-2">
         <h1 class="text-3xl font-semibold tracking-tight">Hallo, ik ben Ilyas!</h1>
-        <p class="leading-relaxed text-gray-700">Op deze website vind je een overzicht van mijn projecten, ideeën en experimenten. Ik geloof dat een goed digitaal product begint bij helder inzicht: wat heeft een gebruiker écht nodig, welke technologie past het best bij de uitdaging en hoe zorg je ervoor dat het eindresultaat intuïtief, efficiënt en duurzaam is? Vanuit die visie ontwerp en ontwikkel ik projecten waar functionaliteit en creativiteit elkaar versterken.</p>
+        <p class="leading-relaxed text-gray-700 dark:text-gray-300">Op deze website vind je een overzicht van mijn projecten, ideeën en experimenten. Ik geloof dat een goed digitaal product begint bij helder inzicht: wat heeft een gebruiker écht nodig, welke technologie past het best bij de uitdaging en hoe zorg je ervoor dat het eindresultaat intuïtief, efficiënt en duurzaam is? Vanuit die visie ontwerp en ontwikkel ik projecten waar functionaliteit en creativiteit elkaar versterken.</p>
       </article>
     </section>
-    <p class="leading-relaxed text-gray-700">Als developer werk ik graag op het snijvlak van front-end, back-end en interactieontwerp. Of het nu gaat om een moderne webapplicatie, een betrouwbaar systeem op maat of een visueel aantrekkelijke interface: bij elk project zoek ik naar oplossingen die zowel technisch sterk als prettig in gebruik zijn. Schone code, overzichtelijke structuur en oog voor detail vormen de basis van mijn workflow.</p>
-    <p class="leading-relaxed text-gray-700">Op mijn portfolio ontdek je uiteenlopende projecten, van kleine tools en persoonlijke experimenten tot volledige applicaties en samenwerkingstrajecten. Elk project laat een stukje van mijn visie en aanpak zien: helder, doelgericht en met aandacht voor de gebruikerservaring. Ik deel niet alleen de eindresultaten, maar ook het proces erachter. Zo krijg je een eerlijk beeld van hoe ideeën groeien, obstakels worden opgelost en hoe techniek en ontwerp samenkomen.</p>
-    <p class="leading-relaxed text-gray-700">Ben je nieuwsgierig naar mijn werk of op zoek naar een developer die met je meedenkt? Neem gerust een kijkje in mijn projecten en voel je vrij om contact op te nemen. Ik denk graag mee over nieuwe concepten, technische vraagstukken of creatieve digitale uitdagingen.</p>
-    <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-pink-700 px-4 py-2 text-white hover:bg-pink-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Als developer werk ik graag op het snijvlak van front-end, back-end en interactieontwerp. Of het nu gaat om een moderne webapplicatie, een betrouwbaar systeem op maat of een visueel aantrekkelijke interface: bij elk project zoek ik naar oplossingen die zowel technisch sterk als prettig in gebruik zijn. Schone code, overzichtelijke structuur en oog voor detail vormen de basis van mijn workflow.</p>
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Op mijn portfolio ontdek je uiteenlopende projecten, van kleine tools en persoonlijke experimenten tot volledige applicaties en samenwerkingstrajecten. Elk project laat een stukje van mijn visie en aanpak zien: helder, doelgericht en met aandacht voor de gebruikerservaring. Ik deel niet alleen de eindresultaten, maar ook het proces erachter. Zo krijg je een eerlijk beeld van hoe ideeën groeien, obstakels worden opgelost en hoe techniek en ontwerp samenkomen.</p>
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Ben je nieuwsgierig naar mijn werk of op zoek naar een developer die met je meedenkt? Neem gerust een kijkje in mijn projecten en voel je vrij om contact op te nemen. Ik denk graag mee over nieuwe concepten, technische vraagstukken of creatieve digitale uitdagingen.</p>
+    <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-pink-700 px-4 py-2 text-white hover:bg-pink-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
       Bekijk mijn projecten
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>
@@ -48,25 +67,25 @@
 
   <aside class="flex flex-col gap-4">
     <h2 class="text-xl font-semibold">Recente projecten</h2>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 bg-cyan-400 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
       <h3 class="font-semibold">Slimme woning in Python</h3>
-      <p class="text-sm text-gray-600">Simulatie van een slimme woning gemaakt in Python.</p>
-      <a href="project1.html" class="text-sm text-pink-700 underline hover:text-pink-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Lees meer</a>
+      <p class="text-sm text-gray-900 dark:text-gray-100">Simulatie van een slimme woning gemaakt in Python.</p>
+      <a href="project1.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
     </article>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 bg-cyan-400 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
       <h3 class="font-semibold">Netwerktopologie in Packet Tracer</h3>
-      <p class="text-sm text-gray-600">Topologie waarin DHCP, VLAN's, trunking en meer geconfigueerd zijn.</p>
-      <a href="project2.html" class="text-sm text-pink-700 underline hover:text-pink-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Lees meer</a>
+      <p class="text-sm text-gray-900 dark:text-gray-100">Topologie waarin DHCP, VLAN's, trunking en meer geconfigureerd zijn.</p>
+      <a href="project2.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
     </article>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 bg-cyan-400 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
       <h3 class="font-semibold">King-of-the-hill website voor video games</h3>
-      <p class="text-sm text-gray-600">Website om spelers in een King-of-the-hill formaat geld te laten winnen.</p>
-      <a href="project3.html" class="text-sm text-pink-700 underline hover:text-pink-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">Lees meer</a>
+      <p class="text-sm text-gray-900 dark:text-gray-100">Website om spelers in een King-of-the-hill formaat geld te laten winnen.</p>
+      <a href="project3.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
     </article>
   </aside>
 
   <footer class="rounded-lg bg-black px-4 py-4 text-center text-sm text-white lg:col-span-3">
-    <p>&copy; 2026 Ilyas Janssens</p>
+    <p>&copy; <span data-jaar>2026</span> Ilyas Janssens</p>
   </footer>
 </body>
 </html>
