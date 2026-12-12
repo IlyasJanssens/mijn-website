@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ilyas-janssens.netlify.app/sitemap.xml

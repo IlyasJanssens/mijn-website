@@ -2,43 +2,22 @@
     {
         "titel": "Slimme woning in Python",
         "samenvatting": "Simulatie van een slimme woning, gemaakt in Python.",
-        "afbeelding": "images/python.webp",
-        "alt": "Python",
-        "link": "project1.html"
+        "afbeelding": "images/sfeerbeeld3.webp",
+        "alt": "Succesvolle pings",
+        "link": "python.html"
     },
     {
         "titel": "Netwerktopologie",
         "samenvatting": "Topologie waarin DHCP, VLAN's, trunking en meer geconfigureerd zijn.",
-        "afbeelding": "images/pkt.webp",
-        "alt": "Cisco Packet Tracer",
-        "link": "project2.html"
+        "afbeelding": "images/sfeerbeeld2.webp",
+        "alt": "Serverroom",
+        "link": "netwerktopologie.html"
     },
     {
         "titel": "King-of-the-hill",
         "samenvatting": "Website om spelers in een King-of-the-hill-formaat geld te laten winnen.",
-        "afbeelding": "images/html.webp",
-        "alt": "Website",
-        "link": "project3.html"
-    },
-    {
-        "titel": "Project 4",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
         "afbeelding": "images/sfeerbeeld1.webp",
-        "alt": "Sfeerbeeld",
-        "link": "project4.html"
-    },
-    {
-        "titel": "Project 5",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/sfeerbeeld2.webp",
-        "alt": "Sfeerbeeld",
-        "link": "project5.html"
-    },
-    {
-        "titel": "Project 6",
-        "samenvatting": "De nieuwste projecten komen weldra online.",
-        "afbeelding": "images/sfeerbeeld3.webp",
-        "alt": "Sfeerbeeld",
-        "link": "project6.html"
+        "alt": "Netwerkbeheerder",
+        "link": "king-of-the-hill.html"
     }
 ]

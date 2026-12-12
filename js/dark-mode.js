@@ -1,10 +1,11 @@
 const html = document.documentElement;
 const knop = document.getElementById("modus-knop");
+const tekst = document.getElementById("modus-tekst");
 
 function zetModus(donker) {
     html.classList.toggle("dark", donker);
     if (knop) {
-        knop.textContent = donker ? "Lichte modus" : "Donkere modus";
+        tekst.textContent = donker ? "Lichte modus" : "Donkere modus";
     }
 }
 

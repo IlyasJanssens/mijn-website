@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.2173, 4.4856], 16);
+const kaart = L.map("kaart").setView([51.2181, 4.4077], 12);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
@@ -12,6 +12,6 @@ const logo = L.icon({
     popupAnchor: [0, -26]
 });
 
-L.marker([51.2173, 4.4856], { icon: logo, alt: "Sportoase Grote Schijn", title: "Sportoase Grote Schijn" })
+L.marker([51.2181, 4.4077], { icon: logo, alt: "Meir", title: "Meir" })
     .addTo(kaart)
-    .bindPopup("Sportoase Grote Schijn, Ruggeveldlaan 488");
+    .bindPopup("Meir, Antwerpen");

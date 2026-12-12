@@ -4,6 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home - Ilyas Janssens</title>
+  <meta name="description" content="Portfolio van Ilyas Janssens, student systeem- en netwerkbeheer.">
+  <link rel="canonical" href="https://ilyas-janssens.netlify.app/">
+  <meta property="og:title" content="Ilyas Janssens - student systeem- en netwerkbeheer">
+  <meta property="og:description" content="Bekijk mijn projecten en neem contact op voor een stage.">
+  <meta property="og:url" content="https://ilyas-janssens.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:site_name" content="Ilyas Janssens">
+  <meta property="og:image" content="https://ilyas-janssens.netlify.app/images/delen-1200x630.jpg">
+  <meta property="og:image:alt" content="Ilyas Janssens, student systeem- en netwerkbeheer.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ilyas Janssens",
+      "url": "https://ilyas-janssens.netlify.app/",
+      "jobTitle": "Student systeem- en netwerkbeheer",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "AP Hogeschool"
+      },
+      "knowsAbout": ["netwerkbeheer", "Cisco Packet Tracer", "Windows Server", "PowerShell"],
+      "sameAs": ["https://github.com/ilyasjanssens"]
+    }
+  </script>
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600&display=swap" rel="stylesheet">
@@ -34,16 +60,16 @@
         <li class="group relative">
           <a href="portfolio.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Portfolio</a>
           <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-gray-700 bg-black p-2 shadow group-hover:block group-focus-within:block">
-            <li><a href="project1.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Slimme woning in Python</a></li>
-            <li><a href="project2.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Netwerktopologie</a></li>
-            <li><a href="project3.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">King-of-the-hill</a></li>
-            <li><a href="project4.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 4</a></li>
-            <li><a href="project5.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 5</a></li>
-            <li><a href="project6.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Project 6</a></li>
+            <li><a href="python.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Slimme woning in Python</a></li>
+            <li><a href="netwerktopologie.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Netwerktopologie</a></li>
+            <li><a href="king-of-the-hill.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">King-of-the-hill</a></li>
           </ul>
         </li>
         <li><a href="contact.html" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Contact</a></li>
-        <li><button type="button" id="modus-knop" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Donkere modus</button></li>
+        <li><button type="button" id="modus-knop" class="block rounded-lg px-3 py-2 text-white hover:bg-gray-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400"><span id="modus-tekst" class="sr-only">Donkere modus</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6 dark:hidden" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden size-6 dark:block" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+        </button></li>
       </ul>
     </nav>
   </header>
@@ -52,13 +78,13 @@
     <section class="flex flex-col gap-4 sm:flex-row sm:gap-6">
       <img src="images/ilyas.webp" alt="Portretfoto van Ilyas" width="400" height="533" class="size-48 flex-none rounded-full object-cover">
       <article class="flex flex-col gap-2">
-        <h1 class="text-3xl font-semibold tracking-tight">Hallo, ik ben Ilyas!</h1>
-        <p class="leading-relaxed text-gray-700 dark:text-gray-300">Op deze website vind je een overzicht van mijn projecten, ideeën en experimenten. Ik geloof dat een goed digitaal product begint bij helder inzicht: wat heeft een gebruiker écht nodig, welke technologie past het best bij de uitdaging en hoe zorg je ervoor dat het eindresultaat intuïtief, efficiënt en duurzaam is? Vanuit die visie ontwerp en ontwikkel ik projecten waar functionaliteit en creativiteit elkaar versterken.</p>
+        <h1 class="text-3xl font-semibold tracking-tight">Status: Online. Naam: Ilyas.</h1>
+        <p class="leading-relaxed text-gray-700 dark:text-gray-300">Ik studeer <strong>Systeem- en Netwerkbeheer</strong> aan AP Hogeschool in Antwerpen. Daarvoor volgde ik twee jaar de bachelor <strong>Cybersecurity &amp; Cloud</strong>. Ik wil weten hoe alles achter de schermen werkt: hoe gegevens van de ene pc naar de andere geraken, waarom een verbinding wegvalt en hoe je een netwerk veilig en overzichtelijk opbouwt.</p>
       </article>
     </section>
-    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Als developer werk ik graag op het snijvlak van front-end, back-end en interactieontwerp. Of het nu gaat om een moderne webapplicatie, een betrouwbaar systeem op maat of een visueel aantrekkelijke interface: bij elk project zoek ik naar oplossingen die zowel technisch sterk als prettig in gebruik zijn. Schone code, overzichtelijke structuur en oog voor detail vormen de basis van mijn workflow.</p>
-    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Op mijn portfolio ontdek je uiteenlopende projecten, van kleine tools en persoonlijke experimenten tot volledige applicaties en samenwerkingstrajecten. Elk project laat een stukje van mijn visie en aanpak zien: helder, doelgericht en met aandacht voor de gebruikerservaring. Ik deel niet alleen de eindresultaten, maar ook het proces erachter. Zo krijg je een eerlijk beeld van hoe ideeën groeien, obstakels worden opgelost en hoe techniek en ontwerp samenkomen.</p>
-    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Ben je nieuwsgierig naar mijn werk of op zoek naar een developer die met je meedenkt? Neem gerust een kijkje in mijn projecten en voel je vrij om contact op te nemen. Ik denk graag mee over nieuwe concepten, technische vraagstukken of creatieve digitale uitdagingen.</p>
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">In <strong>Cisco Packet Tracer</strong> deel ik netwerken op in VLAN's, verbind ik switches met trunks en laat ik toestellen hun IP-adres krijgen via DHCP. Daarnaast richt ik <strong>Windows Server</strong> in op virtuele machines en automatiseer ik taken met <strong>PowerShell</strong>. Werkt iets niet, dan zoek ik stap voor stap uit waar het misloopt.</p>
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Op deze site vind je projecten uit mijn opleiding: van een <strong>volledige netwerktopologie</strong> tot een simulatie in Python en een kleine website in HTML, CSS en JavaScript. Bij elk project lees je wat ik deed, waar ik op vastliep en wat ik eruit leerde.</p>
+    <p class="leading-relaxed text-gray-700 dark:text-gray-300">Vanaf <strong>februari 2027</strong> zoek ik een <strong>stageplaats</strong> in systeem- of netwerkbeheer. Bekijk gerust mijn projecten of neem contact met me op.</p>
     <a href="portfolio.html" class="inline-flex items-center gap-2 rounded-lg bg-pink-700 px-4 py-2 text-white hover:bg-pink-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
       Bekijk mijn projecten
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -67,20 +93,20 @@
 
   <aside class="flex flex-col gap-4">
     <h2 class="text-xl font-semibold">Recente projecten</h2>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-700 bg-black dark:bg-gray-800 text-white p-4">
       <h3 class="font-semibold">Slimme woning in Python</h3>
-      <p class="text-sm text-gray-900 dark:text-gray-100">Simulatie van een slimme woning gemaakt in Python.</p>
-      <a href="project1.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
+      <p class="text-sm text-white">Simulatie van een slimme woning gemaakt in Python.</p>
+      <a href="python.html" class="text-sm text-pink-400 underline hover:text-pink-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Lees meer</a>
     </article>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-700 bg-black dark:bg-gray-800 text-white p-4">
       <h3 class="font-semibold">Netwerktopologie in Packet Tracer</h3>
-      <p class="text-sm text-gray-900 dark:text-gray-100">Topologie waarin DHCP, VLAN's, trunking en meer geconfigureerd zijn.</p>
-      <a href="project2.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
+      <p class="text-sm text-white">Topologie waarin DHCP, VLAN's, trunking en meer geconfigureerd zijn.</p>
+      <a href="netwerktopologie.html" class="text-sm text-pink-400 underline hover:text-pink-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Lees meer</a>
     </article>
-    <article class="flex flex-col gap-2 rounded-lg border border-gray-200 dark:border-gray-700 bg-cyan-400 dark:bg-gray-800 p-4">
+    <article class="flex flex-col gap-2 rounded-lg border border-gray-700 bg-black dark:bg-gray-800 text-white p-4">
       <h3 class="font-semibold">King-of-the-hill website voor video games</h3>
-      <p class="text-sm text-gray-900 dark:text-gray-100">Website om spelers in een King-of-the-hill formaat geld te laten winnen.</p>
-      <a href="project3.html" class="text-sm text-pink-900 dark:text-pink-300 underline hover:text-pink-950 dark:hover:text-pink-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Lees meer</a>
+      <p class="text-sm text-white">Website om spelers in een King-of-the-hill formaat geld te laten winnen.</p>
+      <a href="king-of-the-hill.html" class="text-sm text-pink-400 underline hover:text-pink-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-400">Lees meer</a>
     </article>
   </aside>
 
